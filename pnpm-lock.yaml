@@ -8,6 +8,12 @@ importers:
 
   .:
     dependencies:
+      '@fontsource-variable/noto-sans-tc':
+        specifier: 5.3.2
+        version: 5.3.2
+      '@fontsource-variable/noto-serif-tc':
+        specifier: 5.3.2
+        version: 5.3.2
       '@google/genai':
         specifier: ^2.10.0
         version: 2.10.0
@@ -376,6 +382,12 @@ packages:
 
   '@floating-ui/utils@0.2.11':
     resolution: {integrity: sha512-RiB/yIh78pcIxl6lLMG0CgBXAZ2Y0eVHqMPYugu+9U0AeT6YBeiJpf7lbdJNIugFP5SIjwNRgo4DhR1Qxi26Gg==}
+
+  '@fontsource-variable/noto-sans-tc@5.3.2':
+    resolution: {integrity: sha512-aNag5M9caPp/WveA3mzC3fjGBDDPoQmV20lDEk9QuXqEb9q7iEyVM095J2RZ8tyagcJVPfShAyKeOHbeljQVBw==}
+
+  '@fontsource-variable/noto-serif-tc@5.3.2':
+    resolution: {integrity: sha512-EVY1QSgrn61maJPoMMbCviUCO4UbfH50DvVofRTAi/XJ/gFDGewwU4R8nqZ5sapTt4dvyynguJRJykK2Jtuzsg==}
 
   '@formatjs/fast-memoize@3.1.6':
     resolution: {integrity: sha512-H5aexk1Le7T9TPmscacZ+1pR6CTa2n1wq+HDVGXhH8TzUlQQpeXzZs91dRtmFHrbeNbjPFPfQujUqm7MHgVoXQ==}
@@ -4542,6 +4554,10 @@ snapshots:
       react-dom: 19.2.4(react@19.2.4)
 
   '@floating-ui/utils@0.2.11': {}
+
+  '@fontsource-variable/noto-sans-tc@5.3.2': {}
+
+  '@fontsource-variable/noto-serif-tc@5.3.2': {}
 
   '@formatjs/fast-memoize@3.1.6': {}
 

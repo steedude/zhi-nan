@@ -1,26 +1,12 @@
 import type { Metadata } from 'next'
-import { Noto_Sans_TC, Noto_Serif_TC } from 'next/font/google'
 import { NextIntlClientProvider } from 'next-intl'
 import { getLocale, getMessages } from 'next-intl/server'
 import { AuthProvider } from '@/components/AuthProvider'
 import Header from '@/components/Header'
 import { SITE_URL, siteConfig } from '@/configs/site'
+import '@fontsource-variable/noto-sans-tc'
+import '@fontsource-variable/noto-serif-tc'
 import './globals.css'
-
-/** 內文:黑體;標題與干支:明朝體(古籍感) */
-const sans = Noto_Sans_TC({
-  weight: ['400', '500', '700'],
-  subsets: ['latin'],
-  preload: false,
-  variable: '--font-sans-tc',
-})
-
-const serif = Noto_Serif_TC({
-  weight: ['600', '700'],
-  subsets: ['latin'],
-  preload: false,
-  variable: '--font-serif-tc',
-})
 
 export const metadata: Metadata = {
   metadataBase: SITE_URL,
@@ -83,10 +69,7 @@ export default async function RootLayout({
   const messages = await getMessages()
 
   return (
-    <html
-      lang={locale === 'en' ? 'en' : 'zh-Hant'}
-      className={`${sans.variable} ${serif.variable} h-full antialiased`}
-    >
+    <html lang={locale === 'en' ? 'en' : 'zh-Hant'} className="h-full antialiased">
       <body className="flex min-h-full flex-col">
         <NextIntlClientProvider messages={messages}>
           <AuthProvider>
